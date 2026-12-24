@@ -341,9 +341,8 @@ body.modal-open{overflow:hidden}
   .kpis{grid-template-columns:repeat(var(--kpi-cols-md,2),1fr)}
 }
 
-/* --- Celular --- */
-@media (max-width:760px){
-  :root{--gutter:16px}
+/* --- Menú plegado: desde aquí los enlaces de la barra ya no caben en una línea --- */
+@media (max-width:860px){
   .nav-burger{display:flex}
   .nav-links{display:none;position:absolute;top:var(--nav-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
     background:var(--panel);box-shadow:var(--shadow);
@@ -353,6 +352,11 @@ body.modal-open{overflow:hidden}
   .nav-links a:last-child{border-bottom:none}
   .nav-links a.active{color:var(--link)}
   .nav-links a.active::after{left:-4px;right:auto;top:13px;bottom:13px;width:3px;height:auto}
+}
+
+/* --- Celular --- */
+@media (max-width:760px){
+  :root{--gutter:16px}
   .nav-right{gap:10px}
   .c-3,.c-4,.c-5,.c-6,.c-7,.c-8{grid-column:span 12}
   .sec-title{font-size:var(--fs-lead)}
