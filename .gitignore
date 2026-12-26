@@ -9,6 +9,9 @@
 !/vercel.json
 !/imagenes/
 /imagenes/*
+!/imagenes/app/
+/imagenes/app/*
+!/imagenes/app/*.webp
 !/imagenes/inicio_oscuro.webp
 !/imagenes/inicio_claro.webp
 !/imagenes/registro_oscuro.webp
